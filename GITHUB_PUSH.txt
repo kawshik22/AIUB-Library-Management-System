@@ -1,0 +1,22 @@
+AIUB LIBRARY MANAGEMENT SYSTEM — GITHUB HANDOFF
+
+This folder is already a Git repository with multiple meaningful commits.
+The Git remote is configured as:
+https://github.com/kawshik22/AIUB-Library-Management-System.git
+
+If that repository already exists, the only command you normally need is:
+
+    git push -u origin main
+
+If GitHub asks you to authenticate, complete the GitHub sign-in flow.
+
+To verify the prepared commit history before pushing:
+
+    git log --oneline --decorate --graph -5
+
+You should see several commits, not a single initial commit.
+
+IMPORTANT:
+- Do not commit tele_creds.txt.
+- Do not commit .venv/.
+- Do not use --force unless you intentionally want to overwrite the remote history.
