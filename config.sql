@@ -1,3 +1,5 @@
+-- AIUB Library Management System database schema
+-- University-oriented customization: Department, Semester, Student Number
 CREATE DATABASE IF NOT EXISTS aiub_library;
 USE aiub_library;
 
