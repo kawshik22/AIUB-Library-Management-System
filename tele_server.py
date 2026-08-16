@@ -109,7 +109,8 @@ def generate_csv(query):
         row.append(i[5])
         row.append(i[6])
         row.append(i[7].strftime('%Y-%m-%d'))
-        row.append(i[8])
+        row.append(i[8].strftime('%Y-%m-%d') if i[8] else '')
+        row.append(i[9])
 
         data.append(row)
 
